@@ -148,12 +148,7 @@ Exact filenames are controlled by the code path and the selected `--output-prefi
 ## Development notes
 
 - The code is currently a single-file command-line program rather than a packaged Python module.
-- If turning this into a larger repository, useful additions would include:
-  - `requirements.txt` or `pyproject.toml`;
-  - a small smoke-test configuration;
-  - example output in a separate directory;
-  - continuous-integration checks that run `python -m py_compile` and a short no-plot simulation.
 
 ## License
 
-No licence file is included here. Before publishing on GitHub, add a licence appropriate for your intended reuse policy, for example MIT, BSD-3-Clause, Apache-2.0, or a more restrictive research-code licence.
+No licence file is included here. 
